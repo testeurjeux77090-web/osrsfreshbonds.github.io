@@ -1,1 +1,1 @@
-# osrsfreshbonds.github.io.
+# osrsfreshbonds.github.io
